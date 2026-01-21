@@ -1,0 +1,30 @@
+.container {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+}
+.card {
+    margin-bottom: 10px;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #f0f0f0;
+    transition: transform 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #e0e0e0;
+}
+.text {
+    margin-top: 10px;
+    text-align: center;
+    color: #5680c1;
+}
+.loading {
+    text-align: center;
+    color: #5680c1;
+}
+.bg-color {
+    background-color: #eb0f0f;
+}
